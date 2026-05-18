@@ -48,7 +48,7 @@ Beyond development, I have a strong command of **Data Structures & Algorithms**,
 
 ## 🚀 Key Projects
 
-### 1. [SkillSync - AI Powered Developer Network](https://github.com/Aliya-Aftab/SkillSync)
+### 1. [SkillSync - AI Powered Developer Network](https://github.com/Aliya-Aftab/SkillSync_Website)
 > **Technologies:** React.js, Node.js, Express.js, MongoDB, Google Gemini AI
 
 * **Intelligent Matchmaking:** Engineered a custom compatibility algorithm that matches developers based on tech-stack intersections and skill overlap scores.
